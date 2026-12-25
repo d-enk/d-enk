@@ -17,7 +17,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: Sagargupta16/oss-contributions-card-action@v1
+      - uses: Sagargupta16/oss-contributions-card-action@main
         with:
           style: flat
           commit: true
