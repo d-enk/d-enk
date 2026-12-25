@@ -1,0 +1,23 @@
+name: OSS contribution cards
+
+on:
+  schedule:
+    - cron: "30 6 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/oss-cards.yml
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: Sagargupta16/oss-contributions-card-action@v1
+        with:
+          style: flat
+          commit: true
